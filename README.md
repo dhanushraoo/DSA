@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhanush32651/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/dhanush32651/DSA/tree/master/0014-longest-common-prefix) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhanush32651/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0303-range-sum-query-immutable](https://github.com/dhanush32651/DSA/tree/master/0303-range-sum-query-immutable) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhanush32651/DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/dhanush32651/DSA/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/dhanush32651/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/dhanush32651/DSA/tree/master/0451-sort-characters-by-frequency) |
