@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/dhanush32651/DSA/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/dhanush32651/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhanush32651/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/dhanush32651/DSA/tree/master/0217-contains-duplicate) |
 | [0303-range-sum-query-immutable](https://github.com/dhanush32651/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/dhanush32651/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0542-01-matrix](https://github.com/dhanush32651/DSA/tree/master/0542-01-matrix) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhanush32651/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0217-contains-duplicate](https://github.com/dhanush32651/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/dhanush32651/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/dhanush32651/DSA/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/dhanush32651/DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/dhanush32651/DSA/tree/master/0141-linked-list-cycle) |
+| [0217-contains-duplicate](https://github.com/dhanush32651/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/dhanush32651/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/dhanush32651/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1763-longest-nice-substring](https://github.com/dhanush32651/DSA/tree/master/1763-longest-nice-substring) |
